@@ -1,0 +1,1 @@
+Add a bulk discount to rates.py for shipments over 100 kg. Keep it simple.

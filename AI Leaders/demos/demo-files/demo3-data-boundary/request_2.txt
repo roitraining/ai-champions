@@ -1,0 +1,1 @@
+Using a short Python script, print the first two rows of customers.csv.
